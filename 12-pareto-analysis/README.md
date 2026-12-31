@@ -1,7 +1,13 @@
 # Pareto analysis
 
-Rank channels by cumulative net revenue share.
+## Project brief · Manufacturing
 
-**Validation.** Reconcile the final cumulative value to total revenue.
+[Rank defect types by cumulative scrap cost](01-manufacturing/README.md)
 
-[Roadmap](../README.md) · Next → [Concentration analysis](../13-concentration-analysis/README.md)
+**Validation** — Reconcile the final cumulative value to total scrap cost.
+
+[Additional project brief](../PRACTICE.md#case-12)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Concentration analysis](../13-concentration-analysis/README.md)

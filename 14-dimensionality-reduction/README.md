@@ -1,7 +1,13 @@
 # Dimensionality reduction
 
-Summarize correlated guest attributes with PCA.
+## Project brief · Environment
 
-**Validation.** Standardize units and inspect component loadings.
+[Compress correlated air quality indicators with PCA](01-environment/README.md)
 
-[Roadmap](../README.md) · Next → [Association rule mining](../15-association-rule-mining/README.md)
+**Validation** — Standardize units and inspect component loadings.
+
+[Additional project brief](../PRACTICE.md#case-14)
+
+Study reference in the private Mathematics repository — `linear-algebra/README.md`.
+
+[Project directory](../README.md) · Next → [Association rule mining](../15-association-rule-mining/README.md)

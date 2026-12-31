@@ -1,7 +1,13 @@
 # Data quality analysis
 
-Audit missing prices and impossible stay dates by channel.
+## Project brief · Earth observation
 
-**Validation.** Reconcile rejected rows with the input count.
+[Audit missing station readings by sensor](01-earth-observation/README.md)
 
-[Roadmap](../README.md) · Next → [Descriptive statistics](../03-descriptive-statistics/README.md)
+**Validation** — Separate planned outages from gaps using maintenance logs.
+
+[Additional project brief](../PRACTICE.md#case-02)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Descriptive statistics](../03-descriptive-statistics/README.md)

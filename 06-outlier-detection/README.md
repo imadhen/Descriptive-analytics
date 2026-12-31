@@ -1,7 +1,13 @@
 # Outlier detection
 
-Flag extreme invoices using within-category quartiles.
+## Project brief · Manufacturing
 
-**Validation.** Trace flagged records to group bookings before removing any.
+[Flag unusual cycle times within each product line](01-manufacturing/README.md)
 
-[Roadmap](../README.md) · Next → [Trend analysis](../07-trend-analysis/README.md)
+**Validation** — Check flagged runs against maintenance records.
+
+[Additional project brief](../PRACTICE.md#case-06)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Trend analysis](../07-trend-analysis/README.md)

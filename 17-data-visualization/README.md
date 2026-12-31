@@ -1,7 +1,13 @@
 # Data visualization
 
-Build a monthly occupancy chart with capacity annotations.
+## Project brief · Energy
 
-**Validation.** Show closures and label percentage units.
+[Visualize monthly generation by source](01-energy/README.md)
 
-[Roadmap](../README.md) · Next → [Case studies](../18-case-studies/README.md)
+**Validation** — Check totals against metered output.
+
+[Additional project brief](../PRACTICE.md#case-17)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Case studies](../18-case-studies/README.md)

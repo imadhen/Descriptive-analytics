@@ -1,7 +1,13 @@
 # Cohort analysis
 
-Measure repeat stays by first-visit month.
+## Project brief · Software
 
-**Validation.** Give each cohort the same follow-up period.
+[Track retention by signup month](01-software/README.md)
 
-[Roadmap](../README.md) · Next → [Funnel analysis](../11-funnel-analysis/README.md)
+**Validation** — Compare cohorts at equal ages.
+
+[Additional project brief](../PRACTICE.md#case-10)
+
+Study reference in the private Mathematics repository — `statistics/README.md`.
+
+[Project directory](../README.md) · Next → [Funnel analysis](../11-funnel-analysis/README.md)

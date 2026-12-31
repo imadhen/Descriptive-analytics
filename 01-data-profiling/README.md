@@ -4,7 +4,7 @@
 
 ## Study the technique
 
-[General data profiling](00-general/README.md) · Study guide, hands-on exercise and reusable report template
+[Methodology](00-methodology/README.md) · Record grain · [Checklist](00-methodology/checklists/review.md) · [Practice](00-methodology/practice/README.md)
 
 ## Apply it
 

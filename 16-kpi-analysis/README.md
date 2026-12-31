@@ -1,10 +1,12 @@
 # KPI analysis
 
-## Worked projects
+[Project directory](../README.md)
 
-- [Inspection yield across batches](01-inspection-yield/README.md) · Manufacturing
-- [Hotel occupancy](02-hotel-occupancy/README.md) · Hospitality
+- **Finance** · [Measure on-time invoice payment](01-finance/README.md) · Worked project
+- **Logistics** · [Measure on-time parcel delivery](02-logistics/README.md) · Worked project
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
+**Validation** — Reconcile eligible and timely counts before pooling rates.
 
-[Project directory](../README.md) · Next → [Data visualization](../17-data-visualization/README.md)
+Private Mathematics repository · `statistics/README.md`
+
+[Next technique](../17-data-visualization/README.md)

@@ -1,13 +1,12 @@
 # Data profiling
 
-## Project brief · Retail
+[Project directory](../README.md)
 
-[Identify the unit of observation in order exports](01-retail/README.md)
+- **Finance** · [Profile ledger entries by account and posting ID](01-finance/README.md) · Brief
+- **Logistics** · [Identify the grain of shipment scan records](02-logistics/README.md) · Brief
 
-**Validation** — Compare order IDs with distinct order and line pairs.
+**Validation** — Compare row counts with unique composite keys.
 
-[Additional project brief](../PRACTICE.md#case-01)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Data quality analysis](../02-data-quality-analysis/README.md)
+[Next technique](../02-data-quality-analysis/README.md)

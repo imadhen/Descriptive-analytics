@@ -1,13 +1,12 @@
 # Dimensionality reduction
 
-## Project brief · Environment
+[Project directory](../README.md)
 
-[Compress correlated air quality indicators with PCA](01-environment/README.md)
+- **Finance** · [Compress correlated financial ratios with PCA](01-finance/README.md) · Brief
+- **Logistics** · [Compress correlated warehouse performance indicators with PCA](02-logistics/README.md) · Brief
 
 **Validation** — Standardize units and inspect component loadings.
 
-[Additional project brief](../PRACTICE.md#case-14)
+Private Mathematics repository · `linear-algebra/README.md`
 
-Study reference in the private Mathematics repository — `linear-algebra/README.md`.
-
-[Project directory](../README.md) · Next → [Association rule mining](../15-association-rule-mining/README.md)
+[Next technique](../15-association-rule-mining/README.md)

@@ -1,13 +1,12 @@
 # Pareto analysis
 
-## Project brief · Manufacturing
+[Project directory](../README.md)
 
-[Rank defect types by cumulative scrap cost](01-manufacturing/README.md)
+- **Finance** · [Rank fees by contribution to total cost](01-finance/README.md) · Brief
+- **Logistics** · [Rank delay reasons by lost hours](02-logistics/README.md) · Brief
 
-**Validation** — Reconcile the final cumulative value to total scrap cost.
+**Validation** — Reconcile cumulative contributions to totals.
 
-[Additional project brief](../PRACTICE.md#case-12)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Concentration analysis](../13-concentration-analysis/README.md)
+[Next technique](../13-concentration-analysis/README.md)

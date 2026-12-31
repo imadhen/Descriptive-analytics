@@ -1,13 +1,12 @@
 # Association rule mining
 
-## Project brief · Retail
+[Project directory](../README.md)
 
-[Find products frequently bought together](01-retail/README.md)
+- **Finance** · [Find account services used together](01-finance/README.md) · Brief
+- **Logistics** · [Find items frequently shipped together](02-logistics/README.md) · Brief
 
-**Validation** — Check support and lift on a later period.
+**Validation** — Recheck lift and support in a later period.
 
-[Additional project brief](../PRACTICE.md#case-15)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [KPI analysis](../16-kpi-analysis/README.md)
+[Next technique](../16-kpi-analysis/README.md)

@@ -1,13 +1,10 @@
 # Case studies
 
-## Project brief · Public services
-
-[Summarize monthly service backlogs](01-public-services/README.md)
-
-**Validation** — Reconcile opening backlog plus arrivals less closures.
-
-[Additional project brief](../PRACTICE.md#case-18)
-
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
 [Project directory](../README.md)
+
+- **Finance** · [Prepare a monthly treasury position report](01-finance/README.md) · Brief
+- **Logistics** · [Prepare a warehouse backlog report](02-logistics/README.md) · Brief
+
+**Validation** — Reconcile opening balances plus inflows less outflows.
+
+Private Mathematics repository · `statistics/README.md`

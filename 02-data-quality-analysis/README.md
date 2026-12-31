@@ -1,13 +1,12 @@
 # Data quality analysis
 
-## Project brief · Earth observation
+[Project directory](../README.md)
 
-[Audit missing station readings by sensor](01-earth-observation/README.md)
+- **Finance** · [Audit missing settlement dates and currencies](01-finance/README.md) · Brief
+- **Logistics** · [Check scans for impossible delivery sequences](02-logistics/README.md) · Brief
 
-**Validation** — Separate planned outages from gaps using maintenance logs.
+**Validation** — Separate pending events from invalid records.
 
-[Additional project brief](../PRACTICE.md#case-02)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Descriptive statistics](../03-descriptive-statistics/README.md)
+[Next technique](../03-descriptive-statistics/README.md)

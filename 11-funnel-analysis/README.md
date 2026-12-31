@@ -1,13 +1,12 @@
 # Funnel analysis
 
-## Project brief · E-commerce
+[Project directory](../README.md)
 
-[Locate checkout drop-off by device](01-e-commerce/README.md)
+- **Finance** · [Measure loan application drop-off](01-finance/README.md) · Brief
+- **Logistics** · [Measure quote-to-dispatch conversion](02-logistics/README.md) · Brief
 
-**Validation** — Count users in stage order within one session.
+**Validation** — Require ordered timestamps for each unique journey.
 
-[Additional project brief](../PRACTICE.md#case-11)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Pareto analysis](../12-pareto-analysis/README.md)
+[Next technique](../12-pareto-analysis/README.md)

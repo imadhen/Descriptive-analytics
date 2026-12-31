@@ -1,13 +1,12 @@
 # Segmentation analysis
 
-## Project brief · Telecom
+[Project directory](../README.md)
 
-[Profile subscribers by data usage and tenure](01-telecom/README.md)
+- **Finance** · [Group accounts by balance and activity](01-finance/README.md) · Brief
+- **Logistics** · [Group lanes by volume and variability](02-logistics/README.md) · Brief
 
-**Validation** — Check segment overlap and reconcile subscriber totals.
+**Validation** — Confirm segment membership is mutually exclusive.
 
-[Additional project brief](../PRACTICE.md#case-09)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Cohort analysis](../10-cohort-analysis/README.md)
+[Next technique](../10-cohort-analysis/README.md)

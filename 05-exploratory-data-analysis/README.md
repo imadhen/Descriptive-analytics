@@ -1,13 +1,12 @@
 # Exploratory data analysis
 
-## Project brief · Education
+[Project directory](../README.md)
 
-[Explore study time and course completion](01-education/README.md)
+- **Finance** · [Explore invoice size and days overdue](01-finance/README.md) · Brief
+- **Logistics** · [Explore distance and transit time](02-logistics/README.md) · Brief
 
-**Validation** — Separate active and withdrawn learners before comparing cohorts.
+**Validation** — Stratify by account or route before pooling records.
 
-[Additional project brief](../PRACTICE.md#case-05)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Outlier detection](../06-outlier-detection/README.md)
+[Next technique](../06-outlier-detection/README.md)

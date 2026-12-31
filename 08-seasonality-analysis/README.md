@@ -1,13 +1,12 @@
 # Seasonality analysis
 
-## Project brief · Retail
+[Project directory](../README.md)
 
-[Compare seasonal sales patterns across stores](01-retail/README.md)
+- **Finance** · [Measure month-end cash withdrawal patterns](01-finance/README.md) · Brief
+- **Logistics** · [Measure weekday parcel peaks](02-logistics/README.md) · Brief
 
-**Validation** — Align holiday dates and adjust for opening days.
+**Validation** — Normalize counts by operating days.
 
-[Additional project brief](../PRACTICE.md#case-08)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Segmentation analysis](../09-segmentation-analysis/README.md)
+[Next technique](../09-segmentation-analysis/README.md)

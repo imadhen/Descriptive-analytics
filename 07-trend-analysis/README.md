@@ -1,13 +1,12 @@
 # Trend analysis
 
-## Project brief · Transport
+[Project directory](../README.md)
 
-[Track weekly passenger counts](01-transport/README.md)
+- **Finance** · [Track rolling weekly cash receipts](01-finance/README.md) · Brief
+- **Logistics** · [Track weekly dispatch volumes](02-logistics/README.md) · Brief
 
-**Validation** — Exclude incomplete weeks and annotate strikes.
+**Validation** — Exclude partial weeks and annotate closures.
 
-[Additional project brief](../PRACTICE.md#case-07)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Seasonality analysis](../08-seasonality-analysis/README.md)
+[Next technique](../08-seasonality-analysis/README.md)

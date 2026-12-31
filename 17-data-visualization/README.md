@@ -1,13 +1,12 @@
 # Data visualization
 
-## Project brief · Energy
+[Project directory](../README.md)
 
-[Visualize monthly generation by source](01-energy/README.md)
+- **Finance** · [Visualize monthly cash inflows and outflows](01-finance/README.md) · Brief
+- **Logistics** · [Chart depot throughput against capacity](02-logistics/README.md) · Brief
 
-**Validation** — Check totals against metered output.
+**Validation** — Reconcile plotted values with underlying daily totals.
 
-[Additional project brief](../PRACTICE.md#case-17)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Case studies](../18-case-studies/README.md)
+[Next technique](../18-case-studies/README.md)

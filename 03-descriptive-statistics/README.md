@@ -1,13 +1,12 @@
 # Descriptive statistics
 
-## Project brief · Logistics
+[Project directory](../README.md)
 
-[Summarize delivery times by route](01-logistics/README.md)
+- **Finance** · [Summarize invoice payment delays](01-finance/README.md) · Brief
+- **Logistics** · [Summarize delivery times by route](02-logistics/README.md) · Brief
 
-**Validation** — Compare median and 90th percentile with and without returns.
+**Validation** — Compare medians and 90th percentiles with and without open cases.
 
-[Additional project brief](../PRACTICE.md#case-03)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Distribution analysis](../04-distribution-analysis/README.md)
+[Next technique](../04-distribution-analysis/README.md)

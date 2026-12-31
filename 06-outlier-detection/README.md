@@ -1,13 +1,12 @@
 # Outlier detection
 
-## Project brief · Manufacturing
+[Project directory](../README.md)
 
-[Flag unusual cycle times within each product line](01-manufacturing/README.md)
+- **Finance** · [Flag unusual transfers within account groups](01-finance/README.md) · Brief
+- **Logistics** · [Flag unusually expensive freight movements](02-logistics/README.md) · Brief
 
-**Validation** — Check flagged runs against maintenance records.
+**Validation** — Review flagged records against original documents.
 
-[Additional project brief](../PRACTICE.md#case-06)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Trend analysis](../07-trend-analysis/README.md)
+[Next technique](../07-trend-analysis/README.md)

@@ -1,13 +1,12 @@
 # Cohort analysis
 
-## Project brief · Software
+[Project directory](../README.md)
 
-[Track retention by signup month](01-software/README.md)
+- **Finance** · [Track repayment by loan origination month](01-finance/README.md) · Brief
+- **Logistics** · [Track repeat shipments by first dispatch month](02-logistics/README.md) · Brief
 
 **Validation** — Compare cohorts at equal ages.
 
-[Additional project brief](../PRACTICE.md#case-10)
+Private Mathematics repository · `statistics/README.md`
 
-Study reference in the private Mathematics repository — `statistics/README.md`.
-
-[Project directory](../README.md) · Next → [Funnel analysis](../11-funnel-analysis/README.md)
+[Next technique](../11-funnel-analysis/README.md)

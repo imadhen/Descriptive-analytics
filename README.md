@@ -4,6 +4,8 @@
 
 This portfolio covers **finance and logistics**. Each row links to two applications of the same technique.
 
+[Study data profiling](01-data-profiling/00-general/README.md) before applying it to the two industry projects.
+
 ## Worked projects
 
 - **Finance** · [Measure on-time invoice payment](16-kpi-analysis/01-finance/README.md)

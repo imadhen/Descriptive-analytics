@@ -1,0 +1,7 @@
+entity_id,event_id,reading
+001,A,10
+001,B,12
+002,A,8
+002,A,9
+003,A,
+004,A,0

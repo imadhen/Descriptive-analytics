@@ -2,6 +2,12 @@
 
 [Project directory](../README.md)
 
+## Study the technique
+
+[General data profiling](00-general/README.md) · Study guide, hands-on exercise and reusable report template
+
+## Apply it
+
 - **Finance** · [Profile ledger entries by account and posting ID](01-finance/README.md) · Brief
 - **Logistics** · [Identify the grain of shipment scan records](02-logistics/README.md) · Brief
 
